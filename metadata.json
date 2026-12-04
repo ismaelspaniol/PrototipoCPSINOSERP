@@ -1,0 +1,6 @@
+{
+  "name": "SRP Vale — Gestão de Atas de Registro de Preços",
+  "description": "Sistema de Gestão de Atas de Registro de Preços (SRP) para Consórcio Público do Vale do Sinos e Vale Germânico (RS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

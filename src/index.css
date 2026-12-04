@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@custom-variant hc (&:where(.high-contrast, .high-contrast *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-institutional-red: #C8102E;
+  --color-institutional-red-hover: #A50D26;
+  --color-institutional-gold: #EAB308;
+  --color-institutional-graphite: #111827;
+  --color-institutional-sidebar: #18181B;
+}
+
+:root {
+  --surface-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --surface-subtle: #F1F5F9;
+  --surface-sidebar: #18181B;
+  --surface-topbar: #111827;
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --accent-red: #C8102E;
+  --accent-gold: #EAB308;
+  --accent-focus: #C8102E;
+}
+
+.high-contrast {
+  --surface-canvas: #000000;
+  --surface-card: #09090B;
+  --surface-subtle: #18181B;
+  --surface-sidebar: #000000;
+  --surface-topbar: #000000;
+  --border-subtle: #FFFFFF;
+  --border-strong: #FACC15;
+  --text-primary: #FFFFFF;
+  --text-secondary: #F4F4F5;
+  --text-muted: #E4E4E7;
+  --accent-red: #FACC15;
+  --accent-gold: #FACC15;
+  --accent-focus: #FACC15;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus ring accessibility */
+*:focus-visible {
+  outline: 2px solid var(--accent-focus);
+  outline-offset: 2px;
+}
+
+/* Subtle institutional scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+.high-contrast ::-webkit-scrollbar-thumb {
+  background: #FACC15;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Official Letterhead Print / Save PDF Styling */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #af-printable-document,
+  #af-printable-document * {
+    visibility: visible;
+  }
+  #af-printable-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 16px;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
