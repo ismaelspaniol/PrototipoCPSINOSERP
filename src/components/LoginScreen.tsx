@@ -147,7 +147,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
               </div>
               <div>
                 <p className="text-xs font-semibold tracking-wide text-[#C8102E] hc:text-yellow-400">
-                  Consórcio Público Intermunicipal · Rio Grande do Sul
+                  Consórcio Público Intermunicipal · Rio Grande do Sul · v1.1
                 </p>
                 <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 hc:text-white text-balance mt-0.5">
                   CPVALES — Sistema de Gestão de Atas de Registro de Preços
